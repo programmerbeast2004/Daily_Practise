@@ -1,0 +1,17 @@
+// Last updated: 12/13/2026, 8:52:57 AM
+class Solution {
+    public int[] findDegrees(int[][] matrix) {
+        int n=matrix.length;
+        int[]ans=new int[n];
+        for(int i=0;i<n;i++){
+            int c=0;
+            for(int j=0;j<n;j++){
+                if(matrix[i][j]==1){
+                    c++;
+                }
+            }
+            ans[i]=c;
+        }
+        return ans;
+    }
+}
